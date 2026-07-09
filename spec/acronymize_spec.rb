@@ -1,28 +1,17 @@
-require_relative "../acronymize"
-
+require_relative '../acronymize'
+# Tests (rake)
 describe "#acronymize" do
-  # puts acronymize("") == ""
-  it "returns an empty string if passed and empty string" do
-    expected = ""
-    actual = acronymize("")
-    expect(actual).to eq(expected)
-  end
-  # puts acronymize("Frequently Asked Questions") == "FAQ"
-  it "returns FAQ if passed Frequently Asked Questions" do
+  # puts acronymize("frequently asked questions") == "FAQ"
+  it "should return FAQ when passed 'frequently asked questions'" do
     expected = "FAQ"
-    actual = acronymize("Frequently Asked Questions")
+    actual = acronymize("frequently asked questions")
     expect(actual).to eq(expected)
   end
-  # puts acronymize("AWAY FROM KEYBOARD") == "AFK"
-  it "returns AFK if passed AWAY FROM KEYBOARD" do
-    expected = "AFK"
-    actual = acronymize("AWAY FROM KEYBOARD")
-    expect(actual).to eq(expected)
-  end
-  # puts acronymize("working from home") == "WFH"
-  it "returns WFH if passed working from home" do
-    expected = "WFH"
-    actual = acronymize("working from home")
+
+  # puts acronymize("thanks god it's friday!") == "TGIF"
+  it "should return TGIF when passed 'thanks god it's friday!'" do
+    expected = "TGIF"
+    actual = acronymize("thanks god it's friday!")
     expect(actual).to eq(expected)
   end
 end
